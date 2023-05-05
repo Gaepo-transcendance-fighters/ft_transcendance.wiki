@@ -16,6 +16,7 @@
 
 ## 공통과정 
 - Do it! HTML, CSS, JS + Java 교재 : 매우 심플하게 해당 언어들의 특징들을 소개하고, 필수로 익혀야할 내용들만 담은 교재. 앞부분을 빠르게 훑어서 웹의 기초를 학습한다. 
+- [CSS frog](https://flexboxfroggy.com/) : CSS를 개구리 게임으로 이해할 수 있는 사이트
 - [Modern javascript tutorial](https://ko.javascript.info/) : 학습 보조 및 wiki 대용으로 쓸 수 있음. 왠만한 내용은 확인이 가능하다. 
 - [TypeScript Handbook](https://www.typescriptlang.org/ko/docs/handbook/intro.html) : 타입스크립트에 익숙해지기 위한 학습 도구
 - [코딩앙마 - 타입스크립트 기초 강좌](https://www.youtube.com/watch?v=5oGAkQsGWkc&list=PLZKTXPmaJk8KhKQ_BILr1JKCJbR0EGlx0) : 타입스크립트 감잡기용 인강

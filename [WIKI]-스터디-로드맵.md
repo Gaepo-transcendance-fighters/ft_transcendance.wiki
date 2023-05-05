@@ -28,6 +28,7 @@
 - [NestJS](https://docs.nestjs.com/) : 공식 가이드 문서 
 - [NestJS + docker 로 배포하기](https://www.youtube.com/watch?v=Dr4OXDLGsmI) : 참고용 
 - [NestJS tutorial series](https://www.youtube.com/watch?v=xzu3QXwo1BU&list=PL_cUvD4qzbkw-phjGK2qq0nQiG6gw1cKK) : 영어 버전 그러나 내용은 괜찮아 보임
+- [NestJS 블로그](https://wanago.io/2020/05/11/nestjs-api-controllers-routing-module/) : 잘 설명되어있는 블로그, 타 팀은 로그인 구현할 때 많이 참조함
 - [swagger](https://swagger.io/) : API 문서 자동화 도구, 프론트엔드와의 협업을 위한 도구, https://swagger.io/specification 에서 필요한 것 검색
 - [docker docs](https://docs.docker.com/) : 도커 참고용 문서
 - [nginx docs](https://docs.nginx.com/) : nginx 참고용 문서

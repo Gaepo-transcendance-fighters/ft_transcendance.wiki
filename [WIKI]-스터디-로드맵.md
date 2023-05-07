@@ -24,7 +24,7 @@
 ## 프론트앤드 
 - Modern JavaScript tutorial : 파트 2 ~ BOM, DOM 에 대한 이해
 - 프레임 워크 결정이 필요 : [2023년에 사용할 10가지 인기 있는 프론트엔드 프레임워크](https://appmaster.io/ko/blog/ingi-issneun-peuronteuendeu-peureimweokeu)
-- [제로초 React 강의](https://www.zerocho.com/) : 프레임워크는 공식문서보다 강의를 추천합니다. 제로초 많이 추천하시더라구요
+- [제로초 React 강의](https://www.zerocho.com/) : 리액트는 공식문서보다 강의를 추천합니다. 제로초 많이 추천하시더라구요
 
 ## 백앤드
 - [NestJS](https://docs.nestjs.com/) : 공식 가이드 문서 

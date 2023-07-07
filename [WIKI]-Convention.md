@@ -1,4 +1,4 @@
-##Prittier 설정 값
+## Prittier 설정 값
 
 ```
 {
@@ -10,7 +10,7 @@
 }
 ```
 
-##ESLint 설정 값
+## ESLint 설정 값
 ```
 {
   "extends": ["airbnb", "airbnb/hooks", "airbnb-typescript", "prettier"]
